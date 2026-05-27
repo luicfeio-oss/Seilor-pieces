@@ -13,7 +13,7 @@ humanoid.Died:Connect(function()
         if leaderstats then
             local xp = leaderstats:FindFirstChild("XP")
             if xp then
-                xp.Value = xp.Value + 100 -- Adiciona 100 de XP
+                xp.Value = xp.Value + 19990 -- Adiciona 100 de XP
                 print("O jogador " .. player.Name .. " subiu de XP!")
             end
         end
